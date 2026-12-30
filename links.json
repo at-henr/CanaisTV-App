@@ -1,11 +1,11 @@
 {
   "Rápido": {
-    "movie": "https://superflixapi.baby/filme/$id#noLink",
+    "movie": "https://superflixapi.today/filme/$id#noLink",
     "tv": "https://superflixapi.baby/serie/$tmdb/$seasonNum/$episodeNum#noEpList#noLink"
   },
  "Ultra": {
-    "movie": "https://mgeb.casa/embed/$tmdb",
-    "tv": "https://mgeb.casa/embed/$tmdb-$seasonNum-$episodeNum"
+    "movie": "https://megaembedapi.site/embed/$tmdb",
+    "tv": "https://megaembedapi.site/embed/$tmdb-$seasonNum-$episodeNum"
 },
   "Recomendado": {
     "movie": "https://embedplayapi.top/embed/$id",
