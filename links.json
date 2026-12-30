@@ -4,8 +4,8 @@
     "tv": "https://superflixapi.today/serie/$tmdb/$seasonNum/$episodeNum#noEpList#noLink"
   },
  "Ultra": {
-    "movie": "https://megaembedapi.site/embed/$tmdb",
-    "tv": "https://megaembedapi.site/embed/$tmdb-$seasonNum-$episodeNum"
+    "movie": "https://mgeb.casa/embed/$tmdb",
+    "tv": "https://mgeb.casa/embed/$tmdb-$seasonNum-$episodeNum"
 },
   "Recomendado": {
     "movie": "https://embedplayapi.top/embed/$id",
