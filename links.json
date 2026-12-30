@@ -1,7 +1,7 @@
 {
   "Rápido": {
     "movie": "https://superflixapi.today/filme/$id#noLink",
-    "tv": "https://superflixapi.baby/serie/$tmdb/$seasonNum/$episodeNum#noEpList#noLink"
+    "tv": "https://superflixapi.today/serie/$tmdb/$seasonNum/$episodeNum#noEpList#noLink"
   },
  "Ultra": {
     "movie": "https://megaembedapi.site/embed/$tmdb",
